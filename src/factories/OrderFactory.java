@@ -5,6 +5,7 @@ import strategies.PaymentStrategy;
 
 import java.util.List;
 
+// Interface Factory
 public interface OrderFactory {
     Order createOrder(
             User user, Cart cart, Restaurant restaurant, List<MenuItem> menuItems,

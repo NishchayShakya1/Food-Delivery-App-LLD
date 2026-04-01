@@ -4,6 +4,7 @@ import strategies.PaymentStrategy;
 
 import java.util.List;
 
+// Abstract Order
 public abstract class Order {
     private static int nextOrderId = 0;
 
@@ -25,10 +26,10 @@ public abstract class Order {
     }
 
     public boolean processPayment() {
-        if(paymentStrategy!=null){
+        if (paymentStrategy != null) {
             paymentStrategy.pay(total);
             return true;
-        }else {
+        } else {
             System.out.println("Payment strategy is null");
             return false;
         }
